@@ -3,13 +3,9 @@
 <!-- HEADER -->
 
 <!-- TYPING ANIMATION -->
-<div align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=00F731&center=true&vCenter=true&width=600&height=50&lines=Building+software+that+solves+problems;Exploring+distributed+systems;DevOps+and+Cloud+Engineering;Turning+ideas+into+working+systems"
-    alt="Developer introduction animation"
-    align="center"
-  />
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B65,100:00B4D8&height=200&section=header&text=ISMAIL%20EL%20HADRI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20-%20DevOps%20and%20Cloud&descAlignY=58&descSize=16" width="100%" alt="Ismail El Hadri - Software Engineering and DevOps"/>
+</p>
 
 
 <h3 align="center">SOFTWARE ENGINEERING STUDENT</h3>
@@ -19,8 +15,16 @@
 </p>
 
 <!-- TYPING ANIMATION -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=40&pause=1000&color=00F731&width=435&lines=Building+software+that+solves+problems;Exploring+distributed+systems+;DevOps+and+Cloud+Engineering;Turning+ideas+into+working+systems" alt="Developer introduction animation" /></p>
+
+<!-- TYPING ANIMATION -->
+<div align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=00F731&center=true&vCenter=true&width=600&height=50&lines=Building+software+that+solves+problems;Exploring+distributed+systems;DevOps+and+Cloud+Engineering;Turning+ideas+into+working+systems"
+    alt="Developer introduction animation"
+    align="center"
+  />
+</div>
+
 
 <!-- SOCIAL LINKS -->
 <p align="center">
