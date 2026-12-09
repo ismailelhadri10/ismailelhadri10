@@ -13,7 +13,7 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F731&width=435&lines=Building+software+that+solves+problems;Exploring+distributed+systems+;DevOps+and+Cloud+Engineering;Turning+ideas+into+working+systems" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=40&pause=1000&color=00F731&width=435&lines=Building+software+that+solves+problems;Exploring+distributed+systems+;DevOps+and+Cloud+Engineering;Turning+ideas+into+working+systems" alt="Typing SVG" /></a>
 
 <!-- SOCIAL LINKS -->
 <p align="center">
