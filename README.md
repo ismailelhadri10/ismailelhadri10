@@ -116,28 +116,31 @@ My goal is to become an engineer capable of designing, building and operating so
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 Clubify</h3>
-      <p>A university clubs management platform where students can discover clubs, follow events and request membership.</p>
-      <p><b>Technologies:</b><br/>Spring Boot · React · MySQL · JWT</p>
+      <h3>🤖 INFOM4TH AI Event Assistant</h3>
+      <p>An AI-powered assistant for automating event communication, generating branded posters, announcements and WhatsApp reminders.</p>
+      <p><b>Technologies:</b><br>Java 21 · Spring Boot · React · Ollama · n8n · Docker</p>
+      <p><i>Currently in development.</i></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 MiniFTP</h3>
-      <p>A client-server file transfer application built using TCP sockets and C programming.</p>
-      <p><b>Technologies:</b><br/>C · Linux · TCP/IP · Sockets</p>
+      <h3>🎓 Clubify</h3>
+      <p>A university clubs management platform where students can discover clubs, follow events and request membership.</p>
+      <p><b>Technologies:</b><br>Spring Boot · React · MySQL · JWT</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔄 Exchange Platform</h3>
+      <h3>🌐 MiniFTP</h3>
+      <p>A client-server file transfer application built using TCP sockets and C programming.</p>
+      <p><b>Technologies:</b><br>C · Linux · TCP/IP · Sockets</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔄 HAKWARA Platform</h3>
       <p>A full-stack platform focused on exchanging items between users without buying or selling.</p>
-      <p><b>Technologies:</b><br/>Spring Boot · React · OAuth2</p>
+      <p><b>Technologies:</b><br>Spring Boot · React · OAuth2</p>
       <p><i>Currently in development.</i></p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
-
----
 
 ## ◈ 04 — CURRENTLY EXPLORING
 
