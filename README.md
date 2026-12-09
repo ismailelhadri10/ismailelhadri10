@@ -2,11 +2,7 @@
 
 <!-- HEADER -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B65,100:00B4D8&height=200&section=header&text=ISMAIL%20EL%20HADRI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20%7C%20DevOps%20%26%20Cloud&descAlignY=58&descSize=16&animation=fadeIn"
-    width="100%"
-    alt="Ismail El Hadri - Software Engineering and DevOps"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B65,100:00B4D8&height=200&section=header&text=ISMAIL%20EL%20HADRI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20-%20DevOps%20and%20Cloud&descAlignY=58&descSize=16" width="100%" alt="Ismail El Hadri - Software Engineering and DevOps"/>
 </p>
 
 <h3 align="center">SOFTWARE ENGINEERING STUDENT</h3>
@@ -17,10 +13,7 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Building+software+that+solves+problems%3BExploring+distributed+systems%3BLearning+DevOps+and+Cloud+Engineering%3BTurning+ideas+into+working+systems"
-    alt="Developer introduction animation"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Building+software+that+solves+problems;Exploring+distributed+systems;Learning+DevOps+and+Cloud+Engineering;Turning+ideas+into+working+systems" alt="Developer introduction animation"/>
 </p>
 
 <!-- SOCIAL LINKS -->
@@ -103,7 +96,7 @@ My goal is to become an engineer capable of designing, building and operating so
   <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code"/>
 </p>
 
 ---
@@ -130,6 +123,7 @@ My goal is to become an engineer capable of designing, building and operating so
       <p><b>Technologies:</b><br/>Spring Boot · React · OAuth2</p>
       <p><i>Currently in development.</i></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
@@ -138,9 +132,9 @@ My goal is to become an engineer capable of designing, building and operating so
 ## ◈ 04 — CURRENTLY EXPLORING
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Docker_&_Containerization-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Docker_%26_Containerization-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/CI_CD_Automation-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/>
-  <img src="https://img.shields.io/badge/Cloud_Computing-38BDF8?style=flat-square&logo=icloud&logoColor=white" alt="Cloud Computing"/>
+  <img src="https://img.shields.io/badge/Cloud_Computing-38BDF8?style=flat-square" alt="Cloud Computing"/>
   <img src="https://img.shields.io/badge/Distributed_Systems-64748B?style=flat-square" alt="Distributed Systems"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
 </p>
@@ -189,9 +183,5 @@ You can explore my repositories, projects and contribution history directly on G
 
 <!-- FOOTER -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:123B65,100:0B1020&height=100&section=footer"
-    width="100%"
-    alt="Footer decoration"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:123B65,100:0B1020&height=100&section=footer" width="100%" alt="Footer decoration"/>
 </p>
