@@ -1,7 +1,11 @@
  <!-- ISMAIL EL HADRI — GITHUB PROFILE README -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B65,100:00B4D8&height=200&section=header&text=ISMAIL%20EL%20HADRI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20%7C%20DevOps%20%26%20Cloud&descAlignY=58&descSize=16&animation=fadeIn" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0B1020,123B65,00B4D8&height=200&section=header&text=ISMAIL%20EL%20HADRI&fontSize=42&fontColor=FFFFFF&animation=fadeIn"
+    width="100%"
+    alt="Ismail El Hadri - Software Engineering"
+  />
 </p>
 
 <h3 align="center">SOFTWARE ENGINEERING STUDENT</h3>
